@@ -1,0 +1,31 @@
+group_column,group_value,records,outcomes_recorded,outcome_completeness_pct
+age_group,65+,887,741,83.5
+age_group,50-64,966,811,84.0
+age_group,35-49,1217,1037,85.2
+age_group,0-17,599,514,85.8
+age_group,18-34,1331,1147,86.2
+insurance_status,Uninsured,636,413,64.9
+insurance_status,Medicaid,1405,1140,81.1
+insurance_status,Medicare,1076,976,90.7
+insurance_status,Private,1883,1721,91.4
+language_access,Interpreter Needed,723,556,76.9
+language_access,Missing,189,162,85.7
+language_access,English,4088,3532,86.4
+race_ethnicity,Missing,154,122,79.2
+race_ethnicity,Other,338,284,84.0
+race_ethnicity,Hispanic,977,824,84.3
+race_ethnicity,Black,1068,910,85.2
+race_ethnicity,Asian,408,349,85.5
+race_ethnicity,White,2055,1761,85.7
+service_type,primary care,14,9,64.3
+service_type,Behavioural Health,12,8,66.7
+service_type,chronic_care,19,15,78.9
+service_type,Prmary Care,15,12,80.0
+service_type,Chronic Care,1263,1061,84.0
+service_type,Behavioral Health,946,796,84.1
+service_type,Primary Care,1953,1671,85.6
+service_type,Unknown,15,13,86.7
+service_type,Maternal Health,763,665,87.2
+transportation_barrier,Yes,1010,778,77.0
+transportation_barrier,Missing,312,268,85.9
+transportation_barrier,No,3678,3204,87.1
