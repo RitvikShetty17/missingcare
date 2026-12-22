@@ -16,3 +16,12 @@ REQUIRED = [
 ]
 
 ID_COLUMN = "patient_id"
+
+OUTCOME_COL = "outcome_status"
+GROUP_COLUMNS = ["insurance_status", "race_ethnicity", "age_group",
+                 "service_type", "language_access", "transportation_barrier"]
+
+MIN_GROUP_SIZE = 30
+GAP_CAUTION = 10
+GAP_UNRELIABLE = 20
+ALPHA = 0.05

@@ -1,0 +1,7 @@
+group_column,groups_compared,small_groups_excluded,best_group,best_pct,worst_group,worst_pct,gap_points,p_value,level,message
+insurance_status,4,,Private,91.4,Uninsured,64.9,26.5,7.735428201365108e-66,UNRELIABLE,"Outcome comparison may be unreliable. Private has 91% outcome completeness while Uninsured has 65%. Because missing outcome information is substantially higher in Uninsured, observed outcome differences may not represent actual differences between groups."
+race_ethnicity,6,,White,85.7,Missing,79.2,6.5,0.3552786768689694,OK,No material difference in outcome completeness across groups.
+age_group,5,,18-34,86.2,65+,83.5,2.7,0.3920786944703885,OK,No material difference in outcome completeness across groups.
+service_type,4,"Behavioural Health, Prmary Care, Unknown, chronic_care, primary care",Maternal Health,87.2,Chronic Care,84.0,3.2,0.19117363264742637,CAUTION,"Outcome completeness is similar across the larger groups. Groups with fewer than 30 records were excluded from the comparison: Behavioural Health, Prmary Care, Unknown, chronic_care, primary care."
+language_access,3,,English,86.4,Interpreter Needed,76.9,9.5,3.508865368736567e-10,OK,No material difference in outcome completeness across groups.
+transportation_barrier,3,,No,87.1,Yes,77.0,10.1,1.7150073964790718e-14,CAUTION,"Use caution. No has 87% outcome completeness while Yes has 77%. Because missing outcome information is substantially higher in Yes, observed outcome differences may not represent actual differences between groups."
